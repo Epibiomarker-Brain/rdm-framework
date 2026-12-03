@@ -1,5 +1,4 @@
-# rdm-framework
-EpiBiomarker Brain: Research Data Management Framework
+## EpiBiomarker Brain: Research Data Management Framework
 
 This repository provides publicly shareable specifications, tools, and examples supporting research data management for multimodal and multiscale epilepsy studies conducted at Kuopio University Hospital and the University of Eastern Finland.
 
