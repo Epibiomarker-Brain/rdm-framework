@@ -14,4 +14,14 @@ Kyyriäinen J, Della Pietra A, Torkamani-Azar M, Gómez-Budia M, Abushik P, Novo
 
 ## Support 
 
-Questions and comments can be forwarded to mastaneh.torkamani@uef.fi and jussi.tohka@uef.fi. 
+Questions and comments can be forwarded to 
+
+Prof. Jussi Tohka, Dr. Mastaneh Torkamani-Azar, 
+
+Biomedical Image Analysis research group, A.I. Virtanen Institute for Molecular Sciences, University of Eastern Finland, Kuopio, Finland. 
+
+E-mails: mastaneh[dot]torkamani[at]uef[dot]fi and jussi[dot]tohka[at]uef[dot]fi 
+
+## Data Sharing Statement 
+
+Access to eligible controlled data may be requested through the corresponding authors and must specify the research purpose, requested data modalities and variables, analysis plan, requesting institution, relevant ethical and data-protection approvals, and requested access period. Requests are assessed under the applicable University of Eastern Finland and Kuopio University Hospital governance, participant-consent, data-protection, and institutional requirements. Access is not automatic. Where access is approved, the permitted data, processing environment, and duration of access are defined by the applicable approval and data-use or data-transfer agreement.
