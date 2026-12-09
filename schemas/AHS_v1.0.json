@@ -1,0 +1,472 @@
+{
+  "schema_name": "Analysis-oriented harmonized epilepsy metadata schema",
+  "schema_version": "1.0",
+  "purpose": "Shareable analysis-oriented schema supporting reproducible cross-cohort epilepsy phenotyping and MRI analyses using the EpiBiomarker multimodal surgical subcohort, associated healthy reference participants, and public epilepsy-MRI datasets.",
+  "row_definition": "One row per participant in the cohort-specific harmonized analysis table; MRI fields describe the structural T1-weighted acquisition selected for analysis where applicable.",
+  "general_conventions": {
+    "missing_value": "NA",
+    "source_preservation": "Source values are retained in cohort-specific source/mapping records. This public dictionary defines harmonized analysis variables and does not reproduce protected source-system dictionaries.",
+    "EpiCARE_registry_note": "Selected local REDCap fields originate from or correspond to EpiCARE Registry concepts. Field-level EpiCARE Registry wording and coding are not reproduced in this public schema.",
+    "provenance": "Each harmonized record retains dataset/cohort provenance. Cohort-specific mapping rules and review decisions are version-controlled with the harmonization workflow.",
+    "age_representation": "Exact numeric ages are retained when available. Original source ranges are retained in *_range fields, while *_bin fields provide documented harmonized categories.",
+    "etiology_vs_pathology": "Imaging/clinical etiology and postoperative histopathology are represented as separate variables.",
+    "surgery_representation": "Surgery is decomposed into performed status, laterality, anatomical target, dominant class, additional components, and a source-preserving detail field.",
+    "outcome_representation": "Postoperative outcomes retain their source classification scale. outcome_scale identifies Engel or ILAE coding; no numerical cross-scale conversion is implied.",
+    "scanner_metadata": "Scanner and T1 acquisition metadata are preferentially extracted from BIDS JSON/DICOM technical metadata where available.",
+    "validation": "Required fields are checked for completeness and missingness; rule-based mappings are checked for consistency; ambiguous clinical classifications or mappings require human review."
+  },
+  "variable_order": [
+    "participant",
+    "dataset",
+    "group",
+    "sex",
+    "age_scan_years",
+    "age_scan_bin",
+    "age_onset_years",
+    "age_onset_bin",
+    "age_op_years",
+    "age_op_bin",
+    "duration_onset_to_surgery_years",
+    "etiology",
+    "etiology_mechanism",
+    "etiology_detail",
+    "pathology",
+    "pathology_subtype",
+    "syndrome",
+    "lesion_side",
+    "lesion_lobe",
+    "op_performed",
+    "op_side",
+    "op_lobe",
+    "op_class",
+    "op_components",
+    "op_detail",
+    "reoperation",
+    "outcome_3m",
+    "outcome_year",
+    "outcome_1y",
+    "outcome_latest",
+    "outcome_scale",
+    "n_asm",
+    "scanner_vendor",
+    "scanner_model",
+    "scanner_field_strength",
+    "scanner_site",
+    "t1_sequence_type",
+    "t1_voxel_size",
+    "t1_acq",
+    "age_scan_range",
+    "age_onset_range",
+    "age_op_range"
+  ],
+  "variables": {
+    "participant": {
+      "Domain": "identifier",
+      "Description": "Pseudonymized participant identifier used in the harmonized analysis dataset.",
+      "Type": "string",
+      "Levels_note": "Identifiers are cohort-specific and must not encode directly identifying information."
+    },
+    "dataset": {
+      "Domain": "identifier",
+      "Description": "Source cohort or dataset.",
+      "Type": "string",
+      "Levels": {
+        "KUH-UEF": "EpiBiomarker multimodal surgical subcohort and separately recruited healthy reference participants at Kuopio University Hospital and University of Eastern Finland ",
+        "other": "other"
+      }
+    },
+    "group": {
+      "Domain": "demographic",
+      "Description": "Participant group in the analysis dataset.",
+      "Type": "string",
+      "Levels": {
+        "patient": "participant with epilepsy",
+        "control": "healthy control"
+      }
+    },
+    "sex": {
+      "Domain": "demographic",
+      "Description": "Sex variable as defined by the source study and harmonized for analysis; the source definition is retained in cohort-specific mapping documentation.",
+      "Type": "string",
+      "Levels": {
+        "F": "female",
+        "M": "male",
+        "U": "unknown/other or not classifiable from the source definition"
+      }
+    },
+    "age_scan_years": {
+      "Domain": "age",
+      "Description": "Age at the MRI acquisition selected for analysis, in years. Exact numeric age is retained when available; any cohort-specific numeric derivation from a reported range must be documented and the original range retained in age_scan_range.",
+      "Type": "number",
+      "Unit": "years"
+    },
+    "age_scan_bin": {
+      "Domain": "age",
+      "Description": "Harmonized age-at-scan category used for cross-cohort analysis.",
+      "Type": "categorical",
+      "Levels": {
+        "1": "<1 year",
+        "2": "1-5 years",
+        "3": "6-10 years",
+        "4": "11-15 years",
+        "5": "16-20 years",
+        "6": "21-25 years",
+        "7": "26-30 years",
+        "8": "31-35 years",
+        "9": "36-40 years",
+        "10": "41-45 years",
+        "11": "46-50 years",
+        "12": "51-55 years",
+        "13": "56-60 years",
+        "14": "61-65 years",
+        "15": "66-70 years",
+        "16": "71 years and older"
+      },
+      "Harmonization": "Cohort-specific source ranges are mapped to these analysis bins. Exact numeric ages are retained separately in age_scan_years where available, and the original source range is retained in age_scan_range when applicable."
+    },
+    "age_onset_years": {
+      "Domain": "age",
+      "Description": "Age at epilepsy/seizure onset in years, when a numeric source value is available.",
+      "Type": "number",
+      "Unit": "years"
+    },
+    "age_onset_bin": {
+      "Domain": "age",
+      "Description": "Harmonized developmental category for age at epilepsy/seizure onset.",
+      "Type": "categorical",
+      "Levels": {
+        "1": "<1 year",
+        "2": "1-5 years",
+        "3": "6-10 years",
+        "4": "11-15 years",
+        "5": "16-20 years",
+        "6": "21-25 years",
+        "7": "26-30 years",
+        "8": "31-35 years",
+        "9": "36-40 years",
+        "10": "41-45 years",
+        "11": "46-50 years",
+        "12": "51-55 years",
+        "13": "56-60 years",
+        "14": "61-65 years",
+        "15": "66-70 years",
+        "16": "71 years and older"
+      },
+      "Harmonization": "Cohort-specific source ranges are mapped to these analysis bins. Exact numeric ages are retained separately in age_onset_years where available, and the original source range is retained in age_onset_range when applicable."
+    },
+    "age_op_years": {
+      "Domain": "age",
+      "Description": "Age at epilepsy surgery in years, when a numeric source value is available.",
+      "Type": "number",
+      "Unit": "years"
+    },
+    "age_op_bin": {
+      "Domain": "age",
+      "Description": "Harmonized age-at-surgery category used for cross-cohort analysis.",
+      "Type": "categorical",
+      "Levels": {
+        "1": "<1 year",
+        "2": "1-5 years",
+        "3": "6-10 years",
+        "4": "11-15 years",
+        "5": "16-20 years",
+        "6": "21-25 years",
+        "7": "26-30 years",
+        "8": "31-35 years",
+        "9": "36-40 years",
+        "10": "41-45 years",
+        "11": "46-50 years",
+        "12": "51-55 years",
+        "13": "56-60 years",
+        "14": "61-65 years",
+        "15": "66-70 years",
+        "16": "71 years and older"
+      },
+      "Harmonization": "Cohort-specific source ranges are mapped to these analysis bins. Exact numeric ages are retained separately in age_op_years where available, and the original source range is retained in age_op_range when applicable."
+    },
+    "duration_onset_to_surgery_years": {
+      "Domain": "age",
+      "Description": "Epilepsy duration from onset to surgery, in years, calculated only when compatible numeric onset and surgery ages are available.",
+      "Type": "number",
+      "Unit": "years",
+      "Derived_from": [
+        "age_op_years",
+        "age_onset_years"
+      ],
+      "Publication_note": "Recommended field name before schema freeze: duration_onset_to_surgery_years."
+    },
+    "etiology": {
+      "Domain": "clinical",
+      "Description": "Analysis-oriented imaging/clinical etiological category. This field is kept distinct from postoperative histopathology.",
+      "Type": "categorical",
+      "Levels": {
+        "HS": "hippocampal sclerosis",
+        "FCD": "focal cortical dysplasia",
+        "TUMOR_LEAT": "LEAT/DNT/ganglioglioma or related low-grade epilepsy-associated tumor",
+        "ENCEPHALOCELE": "encephalocele",
+        "HS+FCD": "dual hippocampal sclerosis and focal cortical dysplasia",
+        "DUAL": "other dual pathology/etiology",
+        "OTHER": "other or unspecified category"
+      },
+      "Validation": "Structured mappings are checked against retained source detail; ambiguous or dual cases require review."
+    },
+    "etiology_mechanism": {
+      "Domain": "clinical",
+      "Description": "Higher-level etiological mechanism synthesized from source etiological indicators when supported by the cohort.",
+      "Type": "categorical",
+      "Levels": {
+        "structural": "structural mechanism",
+        "genetic": "genetic mechanism",
+        "structural_genetic": "combined structural and genetic information",
+        "U": "unknown or not resolved from available source information"
+      },
+      "Note": "The current implementation reflects mechanisms represented in the harmonized cohorts; it is not intended as a complete replacement for the full ILAE etiological classification."
+    },
+    "etiology_detail": {
+      "Domain": "clinical",
+      "Description": "Normalized detailed etiological description retained to preserve clinically meaningful source information that is not represented fully by the harmonized etiology category.",
+      "Type": "string",
+      "Source_preserving": true
+    },
+    "pathology": {
+      "Domain": "pathology",
+      "Description": "Postoperative histopathological diagnosis or analysis-oriented pathology grouping. This field is not used as a substitute for imaging/clinical etiology.",
+      "Type": "categorical",
+      "Levels": {
+        "HS": "hippocampal sclerosis",
+        "FCD": "focal cortical dysplasia",
+        "TUMOR_LEAT": "LEAT/DNT/ganglioglioma or related low-grade epilepsy-associated tumor",
+        "ENCEPHALOCELE": "encephalocele",
+        "HS+FCD": "dual hippocampal sclerosis and focal cortical dysplasia",
+        "DUAL": "other dual pathology/etiology",
+        "OTHER": "other or unspecified category"
+      },
+      "Validation": "Derived from structured pathology information and/or pathology text according to cohort-specific rules; ambiguous mappings require review."
+    },
+    "pathology_subtype": {
+      "Domain": "pathology",
+      "Description": "Histopathological subtype when available, for example focal cortical dysplasia subtype.",
+      "Type": "string"
+    },
+    "syndrome": {
+      "Domain": "clinical",
+      "Description": "Epilepsy syndrome label retained or harmonized when available from the source cohort.",
+      "Type": "string",
+      "Validation": "Updated or ambiguous syndrome classifications require clinical review."
+    },
+    "lesion_side": {
+      "Domain": "clinical",
+      "Description": "Laterality of the lesion or imaging/clinical abnormality.",
+      "Type": "categorical",
+      "Levels": {
+        "L": "left",
+        "R": "right",
+        "B": "bilateral",
+        "U": "unknown"
+      }
+    },
+    "lesion_lobe": {
+      "Domain": "clinical",
+      "Description": "Primary lobe associated with the lesion or imaging/clinical abnormality.",
+      "Type": "categorical",
+      "Levels": {
+        "TL": "temporal",
+        "FL": "frontal",
+        "PL": "parietal",
+        "OL": "occipital",
+        "IL": "insular",
+        "ML": "multilobar",
+        "U": "unknown"
+      }
+    },
+    "op_performed": {
+      "Domain": "surgery",
+      "Description": "Whether epilepsy surgery was performed for the record represented in the harmonized dataset.",
+      "Type": "categorical",
+      "Levels": {
+        "0": "no surgery",
+        "1": "surgery performed"
+      }
+    },
+    "op_side": {
+      "Domain": "surgery",
+      "Description": "Laterality of epilepsy surgery, when performed.",
+      "Type": "categorical",
+      "Levels": {
+        "L": "left",
+        "R": "right",
+        "B": "bilateral",
+        "N": "not operated",
+        "U": "unknown"
+      }
+    },
+    "op_lobe": {
+      "Domain": "surgery",
+      "Description": "Primary anatomical lobe or hemispheric target of surgery.",
+      "Type": "categorical",
+      "Levels": {
+        "TL": "temporal",
+        "FL": "frontal",
+        "PL": "parietal",
+        "OL": "occipital",
+        "IL": "insular",
+        "ML": "multilobar",
+        "H": "hemispheric",
+        "U": "unknown"
+      }
+    },
+    "op_class": {
+      "Domain": "surgery",
+      "Description": "Standardized dominant surgical procedure class derived from cohort-specific surgery descriptions.",
+      "Type": "categorical",
+      "Levels": {
+        "LESIONECTOMY": "focal lesion removal",
+        "LOBECTOMY": "lobar resection, including anterior temporal lobectomy where applicable",
+        "CORTECTOMY": "focal cortical resection",
+        "DISCONNECTION": "disconnective procedure",
+        "HEMISPHERECTOMY": "hemispheric surgery",
+        "OTHER": "other or uncommon procedure",
+        "NONE": "no surgery",
+        "UNKNOWN": "missing or unresolved procedure"
+      }
+    },
+    "op_components": {
+      "Domain": "surgery",
+      "Description": "Additional surgical components retained separately from the dominant op_class; multiple components are represented using a documented delimiter.",
+      "Type": "string"
+    },
+    "op_detail": {
+      "Domain": "surgery",
+      "Description": "Normalized source-preserving surgical description retained alongside structured surgical variables.",
+      "Type": "string",
+      "Source_preserving": true
+    },
+    "reoperation": {
+      "Domain": "surgery",
+      "Description": "Whether the represented surgery was a primary surgery or a repeat/reoperation.",
+      "Type": "categorical",
+      "Levels": {
+        "0": "primary surgery",
+        "1": "reoperation"
+      }
+    },
+    "outcome_3m": {
+      "Domain": "outcome",
+      "Description": "Postoperative seizure outcome at approximately 3 months, retained on the cohort-specific source scale.",
+      "Type": "string",
+      "Scale_reference": "See outcome_scale; Engel and ILAE values are not numerically converted into a common scale."
+    },
+    "outcome_year": {
+      "Domain": "outcome",
+      "Description": "Follow-up duration, in years, associated with outcome_latest.",
+      "Type": "number",
+      "Unit": "years"
+    },
+    "outcome_1y": {
+      "Domain": "outcome",
+      "Description": "Postoperative seizure outcome at approximately 1 year, retained on the cohort-specific source scale.",
+      "Type": "string",
+      "Scale_reference": "See outcome_scale; Engel and ILAE values are not numerically converted into a common scale."
+    },
+    "outcome_latest": {
+      "Domain": "outcome",
+      "Description": "Most recent non-missing postoperative seizure outcome available under the cohort-specific follow-up structure.",
+      "Type": "string",
+      "Derived_from": [
+        "available longitudinal postoperative outcome fields"
+      ],
+      "Scale_reference": "See outcome_scale."
+    },
+    "outcome_scale": {
+      "Domain": "outcome",
+      "Description": "Classification system used for postoperative seizure outcomes.",
+      "Type": "categorical",
+      "Levels": {
+        "Engel": "Engel postoperative outcome classification",
+        "ILAE": "ILAE postoperative seizure outcome classification",
+        "Unknown": "scale unavailable or unresolved"
+      }
+    },
+    "n_asm": {
+      "Domain": "clinical",
+      "Description": "Number of antiseizure medications at the cohort-specific evaluation reference point, when available.",
+      "Type": "integer",
+      "Validation": "The evaluation reference point is retained in cohort-specific mapping documentation and is not assumed to be identical across cohorts."
+    },
+    "scanner_vendor": {
+      "Domain": "MRI acquisition",
+      "Description": "Manufacturer of the MRI scanner used for the structural T1-weighted acquisition selected for analysis.",
+      "Type": "categorical",
+      "Levels": {
+        "Siemens": "Siemens Healthineers",
+        "GE": "GE Healthcare",
+        "Philips": "Philips",
+        "Other": "other manufacturer",
+        "Unknown": "manufacturer unavailable"
+      },
+      "Source_priority": "Prefer BIDS JSON/DICOM technical metadata over manually transcribed spreadsheet values when available."
+    },
+    "scanner_model": {
+      "Domain": "MRI acquisition",
+      "Description": "MRI scanner model used for the selected structural acquisition.",
+      "Type": "string",
+      "Source_priority": "Prefer BIDS JSON/DICOM technical metadata when available."
+    },
+    "scanner_field_strength": {
+      "Domain": "MRI acquisition",
+      "Description": "Magnetic field strength of the MRI scanner used for the selected structural acquisition.",
+      "Type": "categorical",
+      "Levels": {
+        "1.5T": "1.5 Tesla",
+        "3T": "3 Tesla",
+        "7T": "7 Tesla",
+        "Unknown": "field strength unavailable"
+      }
+    },
+    "scanner_site": {
+      "Domain": "MRI acquisition",
+      "Description": "Acquisition site or center for the selected MRI.",
+      "Type": "string"
+    },
+    "t1_sequence_type": {
+      "Domain": "MRI acquisition",
+      "Description": "Harmonized structural T1-weighted sequence class used for morphometric analysis.",
+      "Type": "categorical",
+      "Levels": {
+        "T1_ISO": "isotropic 3D T1-weighted sequence",
+        "T1_NONISO": "non-isotropic or 2D T1-weighted sequence",
+        "Unknown": "sequence type unavailable or unresolved"
+      }
+    },
+    "t1_voxel_size": {
+      "Domain": "MRI acquisition",
+      "Description": "Voxel dimensions of the selected T1-weighted image, represented in millimeters.",
+      "Type": "string",
+      "Example": "1x1x1 mm"
+    },
+    "t1_acq": {
+      "Domain": "MRI acquisition",
+      "Description": "Cohort- or BIDS-derived acquisition/protocol label used to distinguish T1-weighted acquisition variants selected for analysis.",
+      "Type": "string",
+      "Source_priority": "Derived from BIDS sidecar/naming information or cohort acquisition metadata, with the derivation retained in the processing workflow."
+    },
+    "age_scan_range": {
+      "Domain": "source-preserving age metadata",
+      "Description": "Original source-reported categorical range for age at MRI scan, retained when exact numeric age is unavailable or when cohort-specific range mapping is required.",
+      "Type": "string",
+      "Source_preserving": true
+    },
+    "age_onset_range": {
+      "Domain": "source-preserving age metadata",
+      "Description": "Original source-reported categorical range for age at epilepsy/seizure onset, retained when the source does not provide an exact numeric age.",
+      "Type": "string",
+      "Source_preserving": true
+    },
+    "age_op_range": {
+      "Domain": "source-preserving age metadata",
+      "Description": "Original source-reported categorical range for age at surgery, retained when the source does not provide an exact numeric age.",
+      "Type": "string",
+      "Source_preserving": true
+    }
+  }
+}
