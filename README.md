@@ -6,11 +6,39 @@ The framework addresses source-data preservation, clinical-to-tissue provenance,
 
 Participant-level datasets, protected linkage records, and institution-specific security configurations are not included. Access to research data is governed separately through the responsible institutions.
 
+## Public Data Organization Plan (DOP)
+
+**Version 1.0 | December 2026**
+
+The Public Data Organization Plan provides a reusable technical specification of the research data management framework developed at Kuopio University Hospital (KUH) and the University of Eastern Finland (UEF) since 2022 and continued within EpiBiomarker-Brain.
+
+The specification covers:
+
+- Repository architecture, data layers, and naming conventions.
+- Clinical, imaging, specimen, and cross-modal provenance.
+- Modality-specific organization, including manual lesion annotations, electrophysiology, histology, and multiomics.
+- Semantic interoperability through the Operational Project Dictionary (OPD) and Analysis-oriented Harmonization Schema (AHS).
+- Metadata requirements, quality control, computational reproducibility, and disclosure safeguards.
+
+**Resources**
+
+- [Public Data Organization Plan v1.0 (DOCX)](https://github.com/Epibiomarker-Brain/rdm-framework/tree/main/documentation)
+
+The specification is intended for reuse and adaptation in multimodal and multiscale biomedical research.
+
 ## References 
 
 Kyyriäinen J, Della Pietra A, Torkamani-Azar M, Gómez-Budia M, Abushik P, Novosolova N, et al. Multimodal approach to characterize surgically removed epileptogenic zone from patients with focal drug-resistant epilepsy: From operating room to wet lab. Epilepsia Open. 2026; 11: 347–362. https://doi.org/10.1002/epi4.70174
 
-## License 
+## Licensing and reuse 
+The EpiBiomarker-Brain RDM framework supports open science, methodological reuse, and reproducible research through the following licensing arrangements:
+
+- Software, scripts, and computational workflows: licensed under the [MIT License](https://opensource.org/license/mit).
+- Public Data Organization Plan (DOP), Analysis-oriented Harmonization Schema (AHS), and accompanying documentation, metadata specifications, and synthetic examples: licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+
+These licenses permit reuse, adaptation, and redistribution under their respective terms. Users are encouraged to cite the corresponding versioned resources and associated publications.
+
+Participant-level research data, controlled linkage records, internal governance documents, and third-party materials are not covered by these licenses and remain subject to applicable ethical, legal, institutional, and contractual requirements.
 
 ## Support 
 
