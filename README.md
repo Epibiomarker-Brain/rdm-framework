@@ -33,8 +33,8 @@ Kyyriäinen J, Della Pietra A, Torkamani-Azar M, Gómez-Budia M, Abushik P, Novo
 ## Licensing and reuse 
 The EpiBiomarker-Brain RDM framework supports open science, methodological reuse, and reproducible research through the following licensing arrangements:
 
-- Software, scripts, and computational workflows: licensed under the [MIT License](https://opensource.org/license/mit).
-- Public Data Organization Plan (DOP), Analysis-oriented Harmonization Schema (AHS), and accompanying documentation, metadata specifications, and synthetic examples: licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+- Software, scripts, and computational workflows: licensed under the [MIT License](https://github.com/Epibiomarker-Brain/rdm-framework/blob/main/LICENSE).
+- Public Data Organization Plan (DOP), Analysis-oriented Harmonization Schema (AHS), and accompanying documentation, metadata specifications, and synthetic examples: licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://github.com/Epibiomarker-Brain/rdm-framework/blob/main/LICENSE-CC-BY-4.0).
 
 These licenses permit reuse, adaptation, and redistribution under their respective terms. Users are encouraged to cite the corresponding versioned resources and associated publications.
 
