@@ -1,0 +1,18 @@
+component_or_modality,participants_with_evidence_n,cohort_n,coverage_percent,evidence_source,recruitment_cutoff,coverage_cutoff
+Clinical metadata and surgery records,35,35,100,Sourcedata audit,5/1/2026,11/1/2026
+Diagnostic MRI,35,35,100,Sourcedata audit,5/1/2026,11/1/2026
+Research-protocol in vivo MRI,24,35,68.6,Sourcedata audit,5/1/2026,11/1/2026
+Notes,35,35,100,Sourcedata audit,5/1/2026,11/1/2026
+Media,28,35,80,Sourcedata audit,5/1/2026,11/1/2026
+Intraoperative Neuronavigation,14,35,40,Sourcedata audit,5/1/2026,11/1/2026
+Diagnostic histology,12,35,34.3,Sourcedata audit,5/1/2026,11/1/2026
+Ex vivo MRI,18,35,51.4,Sourcedata audit,5/1/2026,11/1/2026
+Research Histology and IHC,17,35,48.6,Sourcedata audit,5/1/2026,11/1/2026
+Electron microscopy,18,35,51.4,Sourcedata audit,5/1/2026,11/1/2026
+Calcium imaging,5,35,14.3,Sourcedata audit,5/1/2026,11/1/2026
+"MEA, including Hippo-MEA",18,35,51.4,Sourcedata audit,5/1/2026,11/1/2026
+Patch clamp,14,35,40,Sourcedata audit,5/1/2026,11/1/2026
+Organotypic culture,7,35,20,Sourcedata audit,5/1/2026,11/1/2026
+Proteomics,5,35,14.3,Sourcedata audit,5/1/2026,11/1/2026
+Single-nucleus RNA sequencing (snRNA-seq),8,35,22.9,Laboratory records,5/1/2026,11/1/2026
+Spatial transcriptomics,7,35,20,Laboratory records,5/1/2026,11/1/2026
