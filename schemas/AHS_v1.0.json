@@ -1,5 +1,5 @@
 {
-  "schema_name": "Analysis-oriented harmonized epilepsy metadata schema",
+  "schema_name": "Analysis-oriented harmonized schema (AHS)",
   "schema_version": "1.0",
   "purpose": "Shareable analysis-oriented schema supporting reproducible cross-cohort epilepsy phenotyping and MRI analyses using the EpiBiomarker multimodal surgical subcohort, associated healthy reference participants, and public epilepsy-MRI datasets.",
   "row_definition": "One row per participant in the cohort-specific harmonized analysis table; MRI fields describe the structural T1-weighted acquisition selected for analysis where applicable.",
