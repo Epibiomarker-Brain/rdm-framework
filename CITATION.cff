@@ -1,0 +1,86 @@
+
+cff-version: 1.2.0
+title: "EpiBiomarker-Brain Research Data Management Framework"
+message: "If you use or adapt this framework, please cite the associated publication."
+type: software
+authors:
+  - family-names: Torkamani-Azar
+    given-names: Mastaneh
+    orcid: "https://orcid.org/0000-0001-6172-7842"
+  - family-names: Tohka
+    given-names: Jussi
+    orcid: "https://orcid.org/0000-0002-1048-5860"
+repository-code: "https://github.com/Epibiomarker-Brain/rdm-framework"
+keywords:
+  - research data management
+  - epilepsy
+  - neuroinformatics
+  - FAIR data
+  - semantic harmonization
+  - reproducibility
+  - multimodal research
+preferred-citation:
+  type: article
+  title: "Research data management for multimodal and multiscale focal epilepsies: From clinical acquisition to reproducible analysis pipelines"
+  authors:
+    - family-names: Torkamani-Azar
+      given-names: Mastaneh
+    - family-names: Eronen
+      given-names: Henri
+    - family-names: Kyyriäinen
+      given-names: Jenni
+    - family-names: Paasonen
+      given-names: Ekaterina
+    - family-names: Pelkonen
+      given-names: Anssi
+    - family-names: Gomez-Budia
+      given-names: Mireia
+    - family-names: Della Pietra
+      given-names: Adriana
+    - family-names: Narvaez
+      given-names: Omar
+    - family-names: Lezhneva
+      given-names: Vera
+    - family-names: Abushik
+      given-names: Polina
+    - family-names: Novosolova
+      given-names: Nataliia
+    - family-names: Saveleva
+      given-names: Liudmila
+    - family-names: Ghasemi
+      given-names: Fatemeh
+    - family-names: Giudice
+      given-names: Luca
+    - family-names: Liu
+      given-names: Yawu
+    - family-names: Hakumäki
+      given-names: Juhana
+    - family-names: Huotarinen
+      given-names: Antti
+    - family-names: Jutila
+      given-names: Leena
+    - family-names: Rauramaa
+      given-names: Tuomas
+    - family-names: Immonen
+      given-names: Arto
+    - family-names: Jyrkkänen
+      given-names: Henna-Kaisa
+    - family-names: Leinonen
+      given-names: Ville
+    - family-names: Malm
+      given-names: Tarja
+    - family-names: Sierra
+      given-names: Alejandra
+    - family-names: Gröhn
+      given-names: Olli
+    - family-names: Kälviäinen
+      given-names: Reetta
+    - name: "Kuopio Epilepsy Center Epilepsy Surgery Group"
+    - family-names: Tohka
+      given-names: Jussi
+  journal: bioRxiv
+  status: preprint
+  year: 2026
+  month: 12
+  doi: "10.64898/2026.12.22.775984"
+  url: "https://www.biorxiv.org/content/10.64898/2026.12.22.775984v1"
