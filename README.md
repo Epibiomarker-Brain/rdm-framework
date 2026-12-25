@@ -10,33 +10,37 @@ Participant-level datasets, protected linkage records, and institution-specific 
 
 This repository accompanies:
 
-Torkamani-Azar, Mastaneh, et al. **Research data management for multimodal and multiscale focal epilepsies: From clinical acquisition to reproducible analysis pipelines.** bioRxiv (2026). [Preprint (v1)](https://www.biorxiv.org/content/10.64898/2026.12.22.775984v1). https://doi.org/10.64898/2026.12.22.775984
+- Torkamani-Azar, Mastaneh, et al. **Research data management for multimodal and multiscale focal epilepsies: From clinical acquisition to reproducible analysis pipelines.** bioRxiv (2026). [Preprint (v1)](https://www.biorxiv.org/content/10.64898/2026.12.22.775984v1). https://doi.org/10.64898/2026.12.22.775984
 
-The publication describes the design, implementation, and evaluation
-of the RDM framework for multimodal and multiscale epilepsy research
-across Kuopio University Hospital and the University of Eastern Finland.
+The publication describes the design, implementation, and evaluation of the RDM framework for multimodal and multiscale epilepsy research across Kuopio University Hospital and the University of Eastern Finland.
 
-Kyyriäinen, Jenni, et al. **Multimodal approach to characterize surgically removed epileptogenic zone from patients with focal drug‐resistant epilepsy: From operating room to wet lab.** Epilepsia Open 11.1 (2026): 347-362. [https://doi.org/10.1002/epi4.70174](https://doi.org/10.1002/epi4.70174). 
+- Kyyriäinen, Jenni, et al. **Multimodal approach to characterize surgically removed epileptogenic zone from patients with focal drug‐resistant epilepsy: From operating room to wet lab.** Epilepsia Open 11.1 (2026): 347-362. [https://doi.org/10.1002/epi4.70174](https://doi.org/10.1002/epi4.70174). 
 
-## Public Data Organization Plan (DOP)
+## Repository contents 
 
-**Version 1.0 | December 2026**
+| Resource | Version | Description |
+|---|---|---|
+| [Public Data Organization Plan](documentation/) | v1.1 | Data architecture, naming conventions, metadata requirements, and provenance specifications |
+| [Analysis-oriented harmonization schema (AHS)](schemas/) | v1.0 | Machine-readable schema defining 42 harmonized analytical variables |
+| [Computational notebooks](notebooks/) | See individual files | Reusable workflows, synthetic examples, and environment setup instructions |
 
 The Public Data Organization Plan provides a reusable technical specification of the research data management framework developed at Kuopio University Hospital (KUH) and the University of Eastern Finland (UEF) since 2022 and continued within EpiBiomarker-Brain.
 
-The specification covers:
-
+These specifications are intended for reuse and adaptation in multimodal and multiscale biomedical research, covering 
 - Repository architecture, data layers, and naming conventions.
 - Clinical, imaging, specimen, and cross-modal provenance.
 - Modality-specific organization, including manual lesion annotations, electrophysiology, histology, and multiomics.
 - Semantic interoperability through the Operational Project Dictionary (OPD) and Analysis-oriented Harmonization Schema (AHS).
 - Metadata requirements, quality control, computational reproducibility, and disclosure safeguards.
 
-**Resources**
+## How to cite
 
-- [Public Data Organization Plan v1.0 (DOCX)](https://github.com/Epibiomarker-Brain/rdm-framework/tree/main/documentation)
+If you use or adapt this framework, its documentation, schema, or computational workflows, please cite the associated [preprint](https://www.biorxiv.org/content/10.64898/2026.12.22.775984v1).
 
-The specification is intended for reuse and adaptation in multimodal and multiscale biomedical research.
+For machine-readable citation metadata, see [CITATION.cff](CITATION.cff). 
+
+When reusing individual resources, please also identify their
+specific version and, where applicable, the repository release or commit.
 
 ## Licensing and reuse 
 The EpiBiomarker-Brain RDM framework supports open science, methodological reuse, and reproducible research through the following licensing arrangements:
