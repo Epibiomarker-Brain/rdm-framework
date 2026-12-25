@@ -6,6 +6,18 @@ The framework addresses source-data preservation, clinical-to-tissue provenance,
 
 Participant-level datasets, protected linkage records, and institution-specific security configurations are not included. Access to research data is governed separately through the responsible institutions.
 
+## Associated publications
+
+This repository accompanies:
+
+Torkamani-Azar, Mastaneh, et al. **Research data management for multimodal and multiscale focal epilepsies: From clinical acquisition to reproducible analysis pipelines.** bioRxiv (2026). [Preprint (v1)](https://www.biorxiv.org/content/10.64898/2026.12.22.775984v1). https://doi.org/10.64898/2026.12.22.775984
+
+The publication describes the design, implementation, and evaluation
+of the RDM framework for multimodal and multiscale epilepsy research
+across Kuopio University Hospital and the University of Eastern Finland.
+
+Kyyriäinen, Jenni, et al. **Multimodal approach to characterize surgically removed epileptogenic zone from patients with focal drug‐resistant epilepsy: From operating room to wet lab.** Epilepsia Open 11.1 (2026): 347-362. [https://doi.org/10.1002/epi4.70174](https://doi.org/10.1002/epi4.70174). 
+
 ## Public Data Organization Plan (DOP)
 
 **Version 1.0 | December 2026**
@@ -25,10 +37,6 @@ The specification covers:
 - [Public Data Organization Plan v1.0 (DOCX)](https://github.com/Epibiomarker-Brain/rdm-framework/tree/main/documentation)
 
 The specification is intended for reuse and adaptation in multimodal and multiscale biomedical research.
-
-## References 
-
-Kyyriäinen J, Della Pietra A, Torkamani-Azar M, Gómez-Budia M, Abushik P, Novosolova N, et al. Multimodal approach to characterize surgically removed epileptogenic zone from patients with focal drug-resistant epilepsy: From operating room to wet lab. Epilepsia Open. 2026; 11: 347–362. https://doi.org/10.1002/epi4.70174
 
 ## Licensing and reuse 
 The EpiBiomarker-Brain RDM framework supports open science, methodological reuse, and reproducible research through the following licensing arrangements:
